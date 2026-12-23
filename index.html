@@ -243,7 +243,8 @@ textarea{min-height:120px;resize:vertical}
     <div><dt>אזורי פעילות</dt><dd class="regions"><span>דרום</span><span>שפלה</span><span>מרכז</span><span>שרון</span></dd></div>
    </dl>
   </div>
-  <form id="form" novalidate>
+  <form id="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+   <input type="hidden" name="form-name" value="contact"><p hidden><label>לא למילוי<input name="bot-field"></label></p>
    <label>שם מלא<input id="f-name" name="name" required autocomplete="name"></label>
    <label>גוף / עמותה / רשות<input id="f-org" name="org" autocomplete="organization"></label>
    <label>טלפון<input id="f-phone" name="phone" type="tel" required autocomplete="tel" dir="ltr"></label>
@@ -379,14 +380,19 @@ document.querySelectorAll("[data-c]").forEach(el=>{const k=el.dataset.c,v=CONFIG
 $("draft").hidden=!CONFIG.draft;
 $("yr").textContent=new Date().getFullYear();
 
-$("form").addEventListener("submit",e=>{
+$("form").addEventListener("submit",async e=>{
   e.preventDefault();
-  const f=e.target,ok=$("ok");
-  if(!f.name.value.trim()||!f.phone.value.trim()){ok.hidden=false;ok.textContent="נא למלא שם וטלפון.";return;}
-  const body=`שם: ${f.name.value}\nגוף: ${f.org.value}\nטלפון: ${f.phone.value}\nדוא"ל: ${f.email.value}\nסוג: ${f.type.value}\n\n${f.msg.value}`;
+  const f=e.target,ok=$("ok"),btn=f.querySelector('button[type=submit]');
   ok.hidden=false;
-  if(CONFIG.email){location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent("פנייה מהאתר")}&body=${encodeURIComponent(body)}`;ok.textContent=`תוכנת הדואר אמורה להיפתח עם הפנייה. אם היא לא נפתחה, אפשר לכתוב לנו ישירות: ${CONFIG.email}`;}
-  else ok.textContent="תודה! טופס הפנייה יחובר לכתובת הדוא\"ל של המשרד לפני העלייה לאוויר.";
+  if(!f.name.value.trim()||!f.phone.value.trim()){ok.textContent="נא למלא שם וטלפון.";return;}
+  btn.disabled=true;ok.textContent="שולח...";
+  try{
+    const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()});
+    if(!r.ok) throw new Error(r.status);
+    ok.textContent="תודה, הפנייה התקבלה. נציג החברה יחזור אליכם בהקדם.";f.reset();
+  }catch(err){
+    ok.textContent=`לא הצלחנו לשלוח את הטופס. אפשר לפנות אלינו ישירות: ${CONFIG.phone} או ${CONFIG.email}`;
+  }finally{btn.disabled=false;}
 });
 
 renderFilters();renderProjects();renderGallery();
