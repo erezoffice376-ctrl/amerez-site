@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ע.מ. ארז בע"מ</title>
+<meta name="claude:search" content="אתר תדמית לחברת בנייה ע.מ. ארז בע&quot;מ, חברת ביצוע למבני מגורים, מבני ציבור, מבני דת וקהילה ומבנים לתעשייה ולביטחון. כולל פרויקטים עם הדמיות ותמונות מאתרי הבנייה, תחומי פעילות, שיטת עבודה וטופס יצירת קשר. עיצוב מודרני בירוק יער, עם הדמיה של בית כנסת במסך הפתיחה. תבנית אתר, דף נחיתה של חברת בנייה.">
+<meta name="description" content="ע.מ. ארז בע&quot;מ: חברת ביצוע בתחום הבנייה, למבני מגורים, מבני ציבור, מבני דת וקהילה ומבנים לתעשייה ולביטחון. ליווי אישי מהתכנון ועד המסירה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  modern, confident and colourful: a builder proud of real buildings
+   IDEA   a developer's project brochure: big renderings, strong colour bands, bold type
+   PICTURE the Boyan synagogue rendering full-bleed in the opening screen, real site photos below
+   COLOUR warm white ground, near-black ink, forest green lead, terracotta accent, stone sand support
+   TYPE   Heebo 800-900 for headings + Heebo for text
+   LAYOUT hero: rendering full-bleed with text on a dark gradient at the right; phone: same, text over image */
+:root{color-scheme:light;--bg:#faf8f4;--card:#fff;--ink:#1b211e;--mute:#59605b;--line:#e4e0d8;--green:#1f6b47;--green2:#164f35;--deep:#11291e;--terra:#d4623b;--terra2:#b84f2c;--sand:#efe6d6;--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Heebo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Heebo,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:12px}h3{font-size:21px;font-weight:700}
+p{margin:0 0 .9em}a{color:inherit}img{max-width:100%;display:block}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:19px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:999px;border:2px solid var(--terra);background:var(--terra);color:#fff;font:700 17px Heebo,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--terra2);border-color:var(--terra2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}.btn.ghost:hover{background:rgb(255 255 255 / .12)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a href="#main" style="position:absolute;inset-inline-start:-999px" onfocus="this.style.insetInlineStart='8px'">דלג לתוכן</a>
+
+<style>
+.draft{background:var(--terra);color:#fff;text-align:center;font-size:15px;font-weight:500;padding:8px 16px}
+.top{position:sticky;top:0;z-index:20;background:rgb(255 255 255 / .94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand img{height:46px;width:auto}.brand b{font:900 22px Heebo,sans-serif;white-space:nowrap;color:var(--deep)}
+.menu{display:flex;gap:2px;flex-wrap:wrap}.menu a{text-decoration:none;padding:10px 13px;border-radius:999px;font-weight:600}.menu a:hover{background:#eef4f0;color:var(--green)}
+.top .btn{min-height:44px;padding:0 20px;font-size:16px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:10px;font-size:22px;cursor:pointer}
+@media(max-width:900px){.burger{display:block}.menu{display:none;order:9;flex-basis:100%;flex-direction:column}.menu.open{display:flex}.top .btn{display:none}}
+</style>
+<div class="draft" id="draft">טיוטת אתר</div>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#"><img src="assets/mark.png" alt="סמל ע.מ. ארז"><b>ע.מ. ארז בע"מ</b></a>
+  <button class="burger" id="burger" aria-label="תפריט" aria-expanded="false">☰</button>
+  <nav class="menu" id="menu">
+   <a href="#about">אודות</a><a href="#fields">תחומי פעילות</a><a href="#projects">פרויקטים</a><a href="#gallery">גלריה</a><a href="#contact">צור קשר</a>
+  </nav>
+  <a class="btn" href="#contact">לתיאום פגישה</a>
+ </div>
+</header>
+
+<main id="main">
+<style>
+.hero{position:relative;min-height:min(86svh,760px);display:grid;align-items:end;color:#fff;background:var(--deep) url("images/boyan-r2.jpg") center/cover no-repeat;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgb(10 26 18 / .92) 0%,rgb(10 26 18 / .72) 38%,rgb(10 26 18 / .1) 70%),linear-gradient(to top,rgb(10 26 18 / .55),transparent 45%)}
+.hero .in{position:relative;max-width:1240px;width:100%;margin:0 auto;padding:clamp(64px,9vw,120px) max(5vw,16px) clamp(40px,5vw,64px)}
+.hero-txt{max-width:600px}
+.hero h1{font-size:clamp(40px,5.6vw,68px);font-weight:900;margin-bottom:20px}
+.hero h1 span{color:#f3a37f}
+.hero .lead{color:#e3ebe6;font-size:20px;margin-bottom:24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
+.tags li{background:rgb(255 255 255 / .14);border:1px solid rgb(255 255 255 / .3);backdrop-filter:blur(6px);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px;white-space:nowrap}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.ghost{color:#fff}
+.credit{position:absolute;bottom:12px;inset-inline-end:max(5vw,16px);font-size:13px;color:rgb(255 255 255 / .8)}
+.facts{background:var(--green);color:#fff}
+.facts .in2{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 max(5vw,16px)}
+.facts .in2>div{padding:26px 20px;border-inline-start:1px solid rgb(255 255 255 / .2)}.facts .in2>div:first-child{border:0;padding-inline-start:0}
+.facts b{display:block;font:900 clamp(24px,2.6vw,32px)/1.1 Heebo,sans-serif}.facts span{color:#cfe3d7;font-size:15px}
+@media(max-width:820px){.hero::before{background:linear-gradient(to top,rgb(10 26 18 / .95) 0%,rgb(10 26 18 / .75) 55%,rgb(10 26 18 / .25) 100%)}.hero{min-height:640px}.facts .in2{grid-template-columns:repeat(2,minmax(0,1fr))}.facts .in2>div:nth-child(3){border:0;padding-inline-start:0}.facts .in2>div:nth-child(n+3){border-top:1px solid rgb(255 255 255 / .2)}}
+</style>
+<section class="hero">
+ <div class="in">
+  <div class="hero-txt">
+   <h1>בנייה מקצועית בליווי אישי, <span>מהיסוד ועד המסירה</span></h1>
+   <p class="lead">ע.מ. ארז בע"מ היא חברת ביצוע בתחום הבנייה, המבצעת מבני מגורים, מבני ציבור, מבני דת וקהילה ומבנים לתעשייה ולביטחון. החברה מלווה כל מזמין באופן אישי, בהקפדה על לוחות זמנים, איכות ביצוע ושקיפות מלאה.</p>
+   <ul class="tags"><li>קבלן רשום בפנקס הקבלנים</li><li>דרום · שפלה · מרכז · שרון</li></ul>
+   <div class="cta"><a class="btn" href="#projects">לפרויקטים שלנו</a><a class="btn ghost" href="#contact">דברו איתנו</a></div>
+  </div>
+ </div>
+ <span class="credit">הדמיה: בית כנסת באיאן, קריית גת · פנחס מרבך הדמיות אדריכליות</span>
+</section>
+<div class="facts"><div class="in2">
+ <div><b>ביצוע מלא</b><span>שלד, גמר ומסירה</span></div>
+ <div><b>צוות ניהול קבוע</b><span>נוכח באתר לאורך כל הפרויקט</span></div>
+ <div><b>דרום עד שרון</b><span>דרום, שפלה, מרכז ושרון</span></div>
+ <div><b>קבלן רשום</b><span>בפנקס הקבלנים, ענף 100</span></div>
+</div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.about h2{margin-bottom:20px}
+.vals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.val{background:var(--card);border-radius:var(--r);padding:26px 24px;box-shadow:0 2px 4px rgb(0 0 0 / .04),0 12px 32px rgb(20 40 30 / .08);border-top:4px solid var(--green)}
+.val:nth-child(2),.val:nth-child(3){border-top-color:var(--terra)}
+.val svg{width:52px;height:52px;padding:12px;border-radius:14px;background:var(--green);margin-bottom:14px}
+.val:nth-child(2) svg,.val:nth-child(3) svg{background:var(--terra)}
+.val h3{margin-bottom:6px}.val p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.vals{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+ <div class="wrap about">
+  <div>
+   <h2>שותף לביצוע, לאורך כל הדרך</h2>
+   <p class="lead">ע.מ. ארז בע"מ היא חברת ביצוע בתחום הבנייה, הפועלת עבור יזמים, רשויות מקומיות, מוסדות, עמותות ומזמינים פרטיים. החברה מבצעת מגוון רחב של מבנים: מבני מגורים, מבני ציבור וחינוך, מבני דת וקהילה ומבנים לתעשייה ולביטחון.</p>
+   <p>החברה משלבת יכולת ביצוע מקצועית עם ליווי אישי וצמוד. כל פרויקט מנוהל בידי צוות ניהול קבוע הנוכח באתר, לפי לוח זמנים מחייב ובבקרת איכות שוטפת, והמזמין מקבל דיווח סדיר, כך שבכל שלב ברור מה בוצע, מה השלב הבא ומי אחראי עליו.</p>
+  </div>
+  <div class="vals">
+   <div class="val"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2"><circle cx="24" cy="26" r="17"/><path d="M24 15v11l8 5M18 5h12"/></svg><h3>עמידה בלוחות זמנים</h3><p>תכנון עבודה מפורט ומעקב שוטף מול לוח הזמנים, עם עדכון מיידי למזמין על כל שינוי.</p></div>
+   <div class="val"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2"><path d="M6 40h36M10 40V20l14-12 14 12v20"/><path d="M18 40V28h12v12"/></svg><h3>איכות ביצוע</h3><p>סטנדרט ביצוע גבוה בכל שלבי הפרויקט, משלד ועד גמר, ובקרה שוטפת על חומרים וקבלני משנה.</p></div>
+   <div class="val"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2"><path d="M4 26l9-9 8 4 6-5 8 3 9 8M13 17l-5 14 8 7M35 20l5 11-11 9-8-7"/></svg><h3>אמינות ואחריות</h3><p>עבודה מתוך מחויבות מלאה למזמין, לצוותי העבודה ולסביבת הפרויקט.</p></div>
+   <div class="val"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.2"><path d="M6 10h36v22H22l-10 8v-8H6z"/><path d="M14 19h20M14 25h12"/></svg><h3>תקשורת ושקיפות</h3><p>דיווח סדיר הכולל תיעוד מהשטח, וגורם אחראי אחד הזמין למזמין לאורך כל הפרויקט.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.fields{background:var(--deep);color:#fff}
+.fields h2{margin-bottom:32px}
+.fgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.f{background:rgb(255 255 255 / .06);border:1px solid rgb(255 255 255 / .12);border-radius:var(--r);padding:26px 22px;transition:background .2s}
+.f:hover{background:rgb(255 255 255 / .1)}
+.f i{display:block;width:40px;height:5px;border-radius:3px;background:var(--terra);margin-bottom:18px}
+.f:nth-child(even) i{background:#5fbf8a}
+.f h3{margin-bottom:8px}.f p{color:#c3d1c9;font-size:16px;margin:0}
+@media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fields" id="fields">
+ <div class="wrap">
+  <h2>תחומי פעילות</h2>
+  <div class="fgrid">
+   <div class="f"><i></i><h3>מגורים ויזמות</h3><p>ביצוע בנייני מגורים ופרויקטים עבור יזמים, משלב השלד ועד המסירה, בעמידה בלוחות זמנים ובסטנדרט ביצוע גבוה.</p></div>
+   <div class="f"><i></i><h3>מבני ציבור ומוסדות</h3><p>מבנים עבור רשויות מקומיות ומוסדות: מבני חינוך, קהילה ושירותים לתושב, בביצוע לפי מפרט ובפיקוח צמוד.</p></div>
+   <div class="f"><i></i><h3>מבני דת וקהילה</h3><p>בתי כנסת, בתי מדרש, מקוואות ואולמות אירועים, לרבות מתחמים המשלבים מספר שימושים במבנה אחד.</p></div>
+   <div class="f"><i></i><h3>תעשייה וביטחון</h3><p>ביצוע מבני תעשייה ומבנים במתקנים רגישים, בעמידה מלאה בדרישות אבטחת המידע והסיווג של המזמין.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.phead{display:flex;flex-wrap:wrap;align-items:end;gap:16px 32px;margin-bottom:30px}
+.phead h2{margin-inline-end:auto;margin-bottom:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);font:600 16px Heebo,sans-serif;cursor:pointer;color:var(--ink)}
+.filters button:hover{border-color:var(--green)}
+.filters button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px}
+.pc{background:var(--card);border:0;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-align:start;padding:0;font:inherit;color:inherit;cursor:pointer;box-shadow:0 2px 4px rgb(0 0 0 / .04),0 12px 32px rgb(20 40 30 / .09);transition:transform .25s,box-shadow .25s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 4px 8px rgb(0 0 0 / .05),0 20px 44px rgb(20 40 30 / .16)}
+.pimg{aspect-ratio:4/3;background:#e9ece9;position:relative;overflow:hidden}
+.pimg>img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.pc:hover .pimg>img{transform:scale(1.05)}
+.ptile{width:100%;height:100%;display:grid;place-content:center;justify-items:center;gap:12px;background:linear-gradient(135deg,#e7efe9,#f3ece2);color:var(--green2);font-size:15px;font-weight:700}
+.ptile img{width:96px;height:auto}.ptile svg{width:40px;height:40px}
+.ptile.dark{background:linear-gradient(135deg,#1d3a2b,#11291e);color:#e6efe9}
+.st{position:absolute;top:12px;inset-inline-start:12px;background:var(--terra);color:#fff;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px}
+.rtag{position:absolute;bottom:12px;inset-inline-start:12px;background:rgb(17 41 30 / .8);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.pbody{padding:18px 20px 22px}.pbody h3{margin-bottom:2px;font-size:22px}
+.meta{color:var(--mute);font-size:15px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:14px;font-weight:500;background:#e8f1ec;color:var(--green2);border-radius:999px;padding:3px 11px;white-space:nowrap}
+</style>
+<section class="band" id="projects">
+ <div class="wrap">
+  <div class="phead"><h2>פרויקטים</h2><div class="filters" id="filters" role="group" aria-label="סינון פרויקטים"></div></div>
+  <div class="pgrid" id="pgrid"></div>
+ </div>
+</section>
+
+<style>
+.gal{background:var(--sand)}
+.ggrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:760px){.ggrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ggrid figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:#ddd}
+.ggrid img,.ggrid .ph{aspect-ratio:1;width:100%;object-fit:cover;transition:transform .5s}
+.ggrid figure:hover img{transform:scale(1.06)}
+.ggrid figcaption{position:absolute;inset:auto 0 0 0;font-size:14px;font-weight:500;padding:22px 12px 9px;color:#fff;background:linear-gradient(transparent,rgb(10 26 18 / .8))}
+.ph{display:grid;place-items:center;background:#e7dfd0;color:var(--mute);font-size:15px;text-align:center;padding:12px}
+.ph svg{width:40px;height:40px;margin:0 auto 6px;display:block}
+</style>
+<section class="band gal" id="gallery">
+ <div class="wrap">
+  <h2>מהשטח</h2>
+  <p class="lead">תיעוד מאתרי העבודה של החברה.</p>
+  <div class="ggrid" id="ggrid"></div>
+ </div>
+</section>
+
+
+<style>
+.how{background:var(--green);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:34px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{padding:56px 20px 24px;background:rgb(255 255 255 / .08);border-radius:var(--r);position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;top:18px;inset-inline-start:20px;width:30px;height:30px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font:800 16px Heebo,sans-serif}
+.steps h3{font-size:20px;margin:0 0 6px}.steps p{font-size:16px;margin:0;color:#d4e6dc}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:12px}.steps li{padding:20px 64px 20px 20px}.steps li::before{top:20px;inset-inline-start:20px}}
+</style>
+<section class="band how" id="how">
+ <div class="wrap">
+  <h2>שיטת העבודה</h2>
+  <ol class="steps">
+   <li><h3>פגישת התנעה</h3><p>סיור באתר, לימוד התוכניות והדרישות, ותיאום ציפיות בנוגע ללוחות הזמנים ולתקציב.</p></li>
+   <li><h3>הצעת מחיר</h3><p>הצעה מפורטת ושקופה, המבוססת על כתב הכמויות.</p></li>
+   <li><h3>לוח זמנים</h3><p>לוח זמנים מוסכם, הכולל אבני דרך ברורות למעקב המזמין.</p></li>
+   <li><h3>ביצוע ודיווח</h3><p>ביצוע בפיקוח צמוד ודיווח תקופתי למזמין, הכולל תיעוד מהשטח.</p></li>
+   <li><h3>מסירה</h3><p>מסירה מסודרת של המבנה ושל כל המסמכים הנדרשים, וליווי גם לאחר המסירה.</p></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.cinfo dl{margin:26px 0 0;display:grid;gap:16px}
+.cinfo dt{font-weight:600;font-size:15px;color:var(--mute)}.cinfo dd{margin:0;font-size:20px;font-weight:700}
+.regions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.regions span{background:var(--green);color:#fff;border-radius:999px;padding:4px 14px;font-weight:600;font-size:16px}
+form{background:var(--card);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;box-shadow:0 12px 40px rgb(20 40 30 / .1);border-top:6px solid var(--terra)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Heebo,sans-serif;padding:13px 14px;border:1.5px solid #d3cec4;border-radius:10px;background:#fcfbf8;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--green);box-shadow:0 0 0 3px rgb(31 107 71 / .18)}
+textarea{min-height:120px;resize:vertical}
+.ok{grid-column:1/-1;background:#e3f1e9;color:var(--green2);border-radius:10px;padding:12px 14px;margin:0}
+@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+ <div class="wrap contact">
+  <div class="cinfo">
+   <h2>צרו קשר</h2>
+   <p class="lead">לפרטים על פרויקט מגורים, מבנה ציבור, מכרז או פרויקט פרטי, השאירו פרטים ונציג החברה יחזור אליכם בהקדם.</p>
+   <dl>
+    <div><dt>טלפון המשרד</dt><dd data-c="phone"></dd></div>
+    <div><dt>דוא"ל</dt><dd data-c="email"></dd></div>
+    <div><dt>כתובת המשרד</dt><dd data-c="address"></dd></div>
+    <div><dt>אזורי פעילות</dt><dd class="regions"><span>דרום</span><span>שפלה</span><span>מרכז</span><span>שרון</span></dd></div>
+   </dl>
+  </div>
+  <form id="form" novalidate>
+   <label>שם מלא<input id="f-name" name="name" required autocomplete="name"></label>
+   <label>גוף / עמותה / רשות<input id="f-org" name="org" autocomplete="organization"></label>
+   <label>טלפון<input id="f-phone" name="phone" type="tel" required autocomplete="tel" dir="ltr"></label>
+   <label>דוא"ל<input id="f-email" name="email" type="email" autocomplete="email" dir="ltr"></label>
+   <label class="full">סוג הפרויקט<select id="f-type" name="type"><option>מבנה ציבור / רשות מקומית</option><option>בית כנסת / מבנה קהילה</option><option>מכרז</option><option>בנייה פרטית</option><option>אחר</option></select></label>
+   <label class="full">ספרו לנו בקצרה<textarea id="f-msg" name="msg"></textarea></label>
+   <button class="btn full" type="submit">שליחה</button>
+   <p class="ok" id="ok" hidden></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<style>
+.foot{background:var(--deep);color:#c3d1c9;padding:40px max(5vw,16px)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center}
+.foot img{height:58px;width:auto;background:#fff;border-radius:10px;padding:5px 8px}
+.foot p{margin:0;font-size:15px}.foot b{color:#fff}.foot nav{display:flex;flex-wrap:wrap;gap:18px;margin-inline-start:auto}.foot a{text-decoration:none}.foot a:hover{color:#fff}
+</style>
+<footer class="foot">
+ <div class="wrap">
+  <img src="assets/mark.png" alt="">
+  <div><p><b>ע.מ. ארז בע"מ</b></p><p data-c="reg"></p><p>© <span id="yr"></span> כל הזכויות שמורות</p></div>
+  <nav><a href="#projects">פרויקטים</a><a href="#contact">צור קשר</a></nav>
+ </div>
+</footer>
+
+<style>
+dialog{border:0;border-radius:18px;padding:0;width:min(900px,94vw);max-height:92vh;color:var(--ink);background:var(--card)}
+dialog::backdrop{background:rgb(10 26 18 / .7)}
+.dhead{display:flex;gap:12px;align-items:start;padding:24px 26px 6px}.dhead h3{font-size:32px;font-weight:800;margin-inline-end:auto}
+.x{width:44px;height:44px;border:0;background:#eef1ee;border-radius:50%;font-size:22px;cursor:pointer;flex:none}
+.dbody{padding:0 26px 26px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;border-radius:12px;margin:12px 0}
+.slides>*{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:16/10;width:100%;position:relative;margin:0}
+.slides img{width:100%;height:100%;object-fit:contain;background:#16201b}
+.slides figcaption{position:absolute;top:12px;inset-inline-start:12px;background:var(--terra);color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px}
+.snav{display:flex;gap:8px;justify-content:center}.snav button{min-width:44px;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:50%;font-size:18px;cursor:pointer}
+</style>
+<dialog id="dlg" aria-labelledby="dtitle">
+ <div class="dhead"><h3 id="dtitle"></h3><button class="x" id="dclose" aria-label="סגירה">×</button></div>
+ <div class="dbody" id="dbody"></div>
+</dialog>
+
+<script>
+{
+/* ===== הגדרות האתר: כאן מעדכנים פרטים ===== */
+const CONFIG={
+  draft:false,                // לשנות ל-false לפני העלייה לרשת: יעלים את פס הטיוטה
+  phone:"050-376-2000",            // לדוגמה: "08-1234567"
+  email:"erez.office376@gmail.com",            // לדוגמה: "office@domain.co.il"
+  address:"נחל מטע 3, בית שמש",            // לדוגמה: "רחוב, עיר"
+  reg:"קבלן רשום מס' 40426 · ענף 100 · סיווג ג1"
+};
+
+/* ===== פרויקטים =====
+   renders: הדמיות (יוצגו ראשונות, עם תווית "הדמיה")
+   images: תמונות מהשטח, שמות קבצים מתיקיית images
+   type: "dat" מבני דת וקהילה | "public" מבני ציבור | "sec" ביטחוני ותעשייה | "private" פרטי ועמותות */
+const PROJECTS=[
+ {id:"belz",title:"בית כנסת בעלזא",place:"קריית גת",type:"dat",status:"בביצוע",
+  scope:["בית כנסת","אולם אירועים","מקווה","שטיבל"],
+  text:"מתחם קהילתי לקהילת בעלזא בקריית גת: בית כנסת, אולם אירועים לשמחות הקהילה, מקווה ושטיבל. בתמונה: שלד המבנה לאחר איטום חיצוני.",
+  renders:[],images:["belz-01.jpg"]},
+ {id:"boyan",title:"בית כנסת באיאן",place:"קריית גת",type:"dat",status:"בביצוע",
+  scope:["בית כנסת","מקווה"],
+  text:"בית כנסת ומקווה לקהילת באיאן בקריית גת. בהדמיות: המבנה כפי שייראה עם השלמתו, בחזית אבן, חלונות קשתיים גבוהים וגדר מעוצבת. בתמונות: עבודות השלד, טפסות לקירות ולקשתות, הקומה הפנימית והנחת צנרת חימום תת-רצפתי.",
+  renders:["boyan-r1.jpg","boyan-r2.jpg","boyan-r3.jpg","boyan-r4.jpg"],
+  images:["boyan-01.jpg","boyan-02.jpg","boyan-06.jpg","boyan-10.jpg","boyan-12.jpg"]},
+ {id:"gur",title:"בית כנסת גור",place:"קריית גת",type:"dat",status:"בביצוע",
+  scope:["בית כנסת","בית מדרש"],
+  text:"בית כנסת ובית מדרש לקהילת גור בקריית גת: מבנה תפילה ולימוד המתוכנן לקהל מתפללים גדול. בתמונות: קירות השלד עם הפתחים הקשתיים, וטפסות ומסגרות חלונות לקירות הבאים.",renders:[],images:["gur-01.jpg","gur-02.jpg"]},
+ {id:"sec",title:"מפעל ביטחוני",place:"דרום הארץ",type:"sec",status:"בביצוע",classified:true,
+  scope:["מבנה תעשייה","מתקן ביטחוני"],
+  text:"פרויקט ביצוע במתקן ביטחוני בדרום הארץ. לפי דרישות המזמין ואבטחת המידע, פרטי הפרויקט ותמונות ממנו אינם מתפרסמים.",renders:[],images:[]}
+];
+
+const TYPES={all:"הכל",dat:"מבני דת וקהילה",public:"מבני ציבור",sec:"ביטחוני ותעשייה",private:"פרטי ועמותות",res:"מגורים ויזמות"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+
+const camera='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 15h9l3-5h12l3 5h9v23H6z"/><circle cx="24" cy="26" r="7"/></svg>';
+function art(p){
+  if(p.classified) return `<div class="ptile dark"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><rect x="10" y="21" width="28" height="21" rx="3"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/></svg><span>פרויקט מסווג</span></div>`;
+  return `<div class="ptile"><img src="assets/mark.png" alt=""><span>תמונות יתווספו בקרוב</span></div>`;
+}
+const cover=p=>{const r=(p.renders||[])[0],i=p.images[0];
+  if(r) return `<img src="images/${esc(r)}" alt="${esc(p.title)}, הדמיה" loading="lazy"><span class="rtag">הדמיה</span>`;
+  if(i) return `<img src="images/${esc(i)}" alt="${esc(p.title)}" loading="lazy">`;
+  return art(p);};
+
+let filter="all";
+function renderFilters(){
+  const used=["all",...new Set(PROJECTS.map(p=>p.type))];
+  $("filters").innerHTML=used.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===filter}">${TYPES[t]}</button>`).join("");
+}
+function renderProjects(){
+  const list=PROJECTS.filter(p=>filter==="all"||p.type===filter);
+  $("pgrid").innerHTML=list.map(p=>`<button type="button" class="pc" data-id="${esc(p.id)}">
+    <div class="pimg">${cover(p)}${p.status?`<span class="st">${esc(p.status)}</span>`:""}</div>
+    <div class="pbody"><h3>${esc(p.title)}</h3><div class="meta">${esc(p.place)} · ${esc(TYPES[p.type])}</div>
+    <div class="chips">${p.scope.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div></button>`).join("");
+}
+function renderGallery(){
+  const pics=PROJECTS.flatMap(p=>p.images.map(i=>({p,i})));
+  $("ggrid").innerHTML=pics.length?pics.map(({p,i})=>`<figure><img src="images/${esc(i)}" alt="${esc(p.title)}" loading="lazy"><figcaption>${esc(p.title)}, ${esc(p.place)}</figcaption></figure>`).join("")
+   :Array.from({length:8},()=>`<figure><div class="ph"><div>${camera}מקום לתמונה מהשטח</div></div></figure>`).join("");
+}
+function openProject(id){
+  const p=PROJECTS.find(x=>x.id===id); if(!p) return;
+  $("dtitle").textContent=p.title;
+  const items=[...(p.renders||[]).map(s=>({s,r:1})),...p.images.map(s=>({s,r:0}))];
+  const slides=items.length?items.map(o=>`<figure><img src="images/${esc(o.s)}" alt="${esc(p.title)}${o.r?", הדמיה":""}">${o.r?"<figcaption>הדמיה</figcaption>":""}</figure>`).join(""):`<div>${art(p)}</div>`;
+  $("dbody").innerHTML=`<div class="meta">${esc(p.place)} · ${esc(TYPES[p.type])}${p.status?" · "+esc(p.status):""}</div>
+   <div class="slides" id="slides">${slides}</div>
+   ${items.length>1?`<div class="snav"><button type="button" data-d="1" aria-label="הקודמת">›</button><button type="button" data-d="-1" aria-label="הבאה">‹</button></div>`:""}
+   <p>${esc(p.text)}</p><div class="chips">${p.scope.map(s=>`<span>${esc(s)}</span>`).join("")}</div>`;
+  $("dlg").showModal();
+}
+function slide(d){const s=$("slides");if(s)s.scrollBy({left:d*s.clientWidth,behavior:"smooth"});}
+
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.t;renderFilters();renderProjects();});
+$("pgrid").addEventListener("click",e=>{const c=e.target.closest(".pc");if(c)openProject(c.dataset.id);});
+$("dclose").addEventListener("click",()=>$("dlg").close());
+$("dlg").addEventListener("click",e=>{if(e.target===$("dlg"))$("dlg").close();const b=e.target.closest("[data-d]");if(b)slide(+b.dataset.d);});
+$("dlg").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")slide(-1);if(e.key==="ArrowRight")slide(1);});
+$("burger").addEventListener("click",()=>{const m=$("menu");const o=m.classList.toggle("open");$("burger").setAttribute("aria-expanded",o);});
+$("menu").addEventListener("click",e=>{if(e.target.tagName==="A"){$("menu").classList.remove("open");$("burger").setAttribute("aria-expanded","false");}});
+
+document.querySelectorAll("[data-c]").forEach(el=>{const k=el.dataset.c,v=CONFIG[k];
+  if(v&&(k==="phone"||k==="email")){const a=document.createElement("a");a.href=(k==="phone"?"tel:":"mailto:")+v.replace(/-/g,"");a.textContent=v;a.dir="ltr";a.style.textDecoration="none";el.replaceChildren(a);}
+  else el.textContent=v||"יעודכן בקרוב";});
+$("draft").hidden=!CONFIG.draft;
+$("yr").textContent=new Date().getFullYear();
+
+$("form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const f=e.target,ok=$("ok");
+  if(!f.name.value.trim()||!f.phone.value.trim()){ok.hidden=false;ok.textContent="נא למלא שם וטלפון.";return;}
+  const body=`שם: ${f.name.value}\nגוף: ${f.org.value}\nטלפון: ${f.phone.value}\nדוא"ל: ${f.email.value}\nסוג: ${f.type.value}\n\n${f.msg.value}`;
+  ok.hidden=false;
+  if(CONFIG.email){location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent("פנייה מהאתר")}&body=${encodeURIComponent(body)}`;ok.textContent=`תוכנת הדואר אמורה להיפתח עם הפנייה. אם היא לא נפתחה, אפשר לכתוב לנו ישירות: ${CONFIG.email}`;}
+  else ok.textContent="תודה! טופס הפנייה יחובר לכתובת הדוא\"ל של המשרד לפני העלייה לאוויר.";
+});
+
+renderFilters();renderProjects();renderGallery();
+}
+</script>
+</body>
+</html>
